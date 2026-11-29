@@ -1,8 +1,10 @@
 # Ember & Gale — Rooftop Rumble
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Two players, one keyboard](https://img.shields.io/badge/players-2%20on%20one%20keyboard-orange)](https://github.com/geeldorus/best-two-player-fighting-game-20261129-1200)
-[![No build step](https://img.shields.io/badge/build-none%20%E2%80%94%20static%20files-blue)](https://github.com/geeldorus/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/geeldorus/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/geeldorus/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): make the best two-player fighting game. My referral link: https://make.fun/r/wrkfr1gn
 
 A two-player fighting game that runs from static files in any desktop browser — no
 build step, no network, no library. Two original fighters meet on a lantern-lit rooftop
